@@ -1,6 +1,4 @@
-#Introduction to the Pi
 ![](https://cdn-shop.adafruit.com/970x728/3055-06.jpg)
-
 
 # Pin Diagram
 I recommend you keep this handy at all times. I've had it on my desktop since I started tinkering and I still look at it at times. 
