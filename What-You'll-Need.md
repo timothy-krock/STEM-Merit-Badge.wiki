@@ -3,7 +3,7 @@
 ## A Willingness to Google
   
 ## Hardware
-* Raspberry Pi
-* A functioning tank chassis ![](https://sc01.alicdn.com/kf/HTB1jKe5OXXXXXb9XpXXq6xXFXXXU/200388337/HTB1jKe5OXXXXXb9XpXXq6xXFXXXU.jpg)
+* [Raspberry Pi 3](https://www.amazon.com/Raspberry-Model-A1-2GHz-64-bit-quad-core/dp/B01CD5VC92#productDetails)
+* A functioning tank chassis 
 * LED Lights
 * Breadboard and Breadboard Wires
