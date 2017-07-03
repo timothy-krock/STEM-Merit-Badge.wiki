@@ -1,9 +1,9 @@
 ### Welcome to the STEM-Merit-Badge wiki!
 The goal of this project is to create a comprehensive introduction to STEM ideas for Boy Scouts, while also completing the requirements for the following merit badge in a cohesive and concise manner:
-  * Electricity
-  * Programming
-  * Robotics
-  * Engineering 
+  * [Electricity](http://meritbadge.org/wiki/index.php/Electricity)
+  * [Programming](http://meritbadge.org/wiki/index.php/Programming)
+  * [Robotics](http://meritbadge.org/wiki/index.php/Robotics)
+  * [Engineering](http://meritbadge.org/wiki/index.php/Engineering)
 
 ### Inspiration
 I started this project when I discovered that there was a robotics merit badge. I've had a lot of fun tinkering with a few raspberry pi-powered robots in the last few months, and I thought I'd try and put that to better use than the _worse_ R2-D2 I've been working on. 
