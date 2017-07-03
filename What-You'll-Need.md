@@ -7,3 +7,5 @@
 * A functioning tank chassis (I bought something like [this](https://www.amazon.com/dp/B06XQ84BF6?psc=1), but anything with two DC motors should work here. For example, for the )
 * [Breadboard](https://www.amazon.com/Qunqi-point-Experiment-Breadboard-5-5-8-2-0-85cm/dp/B0135IQ0ZC/ref=sr_1_2?s=toys-and-games&ie=UTF8&qid=1498768843&sr=1-2-spons&keywords=breadboard&psc=1) and [Breadboard Wires](https://www.amazon.com/Emperors-Magic-Solderless-Flexible-Breadboard/dp/B01LJ72GTK/ref=sr_1_50?s=toys-and-games&ie=UTF8&qid=1498768941&sr=1-50&keywords=breadboard+wires)
 **Note**: You need both Male to Male wires (above) and [Male to Female](https://www.amazon.com/Elegoo-Premium-Female-tie-points-breadboard/dp/B06XB8TZVC/ref=sr_1_1?ie=UTF8&qid=1498769748&sr=8-1&keywords=f%2Ff+breadboard+wires) wires. 
+* An L293 or SN755410 motor driver 
+
