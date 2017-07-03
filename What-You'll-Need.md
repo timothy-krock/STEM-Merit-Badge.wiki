@@ -1,3 +1,4 @@
+Note: I took a lot of information from [this](https://business.tutsplus.com/tutorials/controlling-dc-motors-using-python-with-a-raspberry-pi--cms-20051) site. If during the wiring or programming phases, my instructions aren't sufficient, I advise looking there.
 ## Patience
   This can take time, double and triple checking your scout's code and wiring can take time.
 ## A Willingness to Google
