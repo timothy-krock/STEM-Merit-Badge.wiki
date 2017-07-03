@@ -12,4 +12,4 @@ Once I had decided to figure out the Robotics merit badge, it only made sense to
 
 On top of Programming, I'm choosing to include the Electricity merit badge in this, because I think the educational value of building a robot goes down drastically if you don't understand why your robot is doing anything. A rudimentary understanding of the underlying circuitry creates a much stronger foundation for robot-building. Additionally, I think merit badges should actually _teach_ skills as opposed to just checking off requirements. 
 
-Now, in a hypocritical 180, I also included the engineering badge, because we'll check off a bunch of the requirements, and also _do engineering_.
+Now, in a hypocritical 180, I also included the engineering badge, because we'll check off a bunch of the requirements, and also _do engineering things_ throughout.
