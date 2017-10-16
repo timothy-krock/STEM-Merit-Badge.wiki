@@ -10,3 +10,8 @@
 **Note**: You need both Male to Male wires (above) and [Male to Female](https://www.amazon.com/Elegoo-Premium-Female-tie-points-breadboard/dp/B06XB8TZVC/ref=sr_1_1?ie=UTF8&qid=1498769748&sr=8-1&keywords=f%2Ff+breadboard+wires) wires. 
 * An L293 or SN755410 motor driver 
 * A Micro SD Card with Raspbian Jesse Installed
+## Interfaces
+* Keyboard
+* Screen
+* USB Mini Charging Chord
+* (Optional) USB Portable Charger so that your robot doesn't need a leash
