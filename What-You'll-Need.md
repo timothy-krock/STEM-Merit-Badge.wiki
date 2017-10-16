@@ -15,3 +15,7 @@
 * Screen
 * USB Mini Charging Chord
 * (Optional) USB Portable Charger so that your robot doesn't need a leash
+## Additionally Recommended
+* Zip Ties
+* Duct Tape
+* Electrical Tape
