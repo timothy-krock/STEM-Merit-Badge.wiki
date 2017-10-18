@@ -11,4 +11,4 @@ Links to Merit Badge Requirements
 [What You'll Need](https://github.com/timothy-krock/STEM-Merit-Badge/wiki/What-You'll-Need)
 # Boring Requirements
 * [Homework](https://github.com/timothy-krock/STEM-Merit-Badge/wiki/Homework)
-# [Safety](https://github.com/timothy-krock/STEM-Merit-Badge/wiki/Safety)
+* [Safety](https://github.com/timothy-krock/STEM-Merit-Badge/wiki/Safety)
