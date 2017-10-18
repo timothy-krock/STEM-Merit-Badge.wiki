@@ -4,6 +4,6 @@
 * Robotics
 Name three career opportunities in robotics. Pick one and find out the education, training, and experience required for this profession. Discuss this with your counselor, and explain why this profession might interest you.
 
-# To save time,
+# To Save Time
  I recommend investigating two robotics careers, two programming careers, and then, more in-depth, Robotics Software Engineering, as it counts for both requirements. 
 
