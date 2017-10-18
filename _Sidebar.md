@@ -19,4 +19,4 @@ Links to Merit Badge Requirements
 * [Programming](https://github.com/timothy-krock/STEM-Merit-Badge/wiki/Programming-Discussion)
 * [Robotics](https://github.com/timothy-krock/STEM-Merit-Badge/wiki/Robotics-Discussion)
 
-# [Electricity Discussion](https://github.com/timothy-krock/STEM-Merit-Badge/wiki/Electricity-Discussion)
+# [Electricity](https://github.com/timothy-krock/STEM-Merit-Badge/wiki/Electricity-Discussion)
