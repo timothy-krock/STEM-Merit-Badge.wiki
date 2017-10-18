@@ -10,7 +10,7 @@ Links to Merit Badge Requirements
 
 [What You'll Need](https://github.com/timothy-krock/STEM-Merit-Badge/wiki/What-You'll-Need)
 # Homework
-* Show Your Counselor Your [Cyber Chip](https://github.com/timothy-krock/STEM-Merit-Badge/wiki/Homework)
+* Show Your Counselor Your [Cyber Chip](http://www.scouting.org/cyberchip.aspx)
 * [Research](https://github.com/timothy-krock/STEM-Merit-Badge/wiki/Homework)
 
 # Discussion
