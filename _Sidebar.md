@@ -16,3 +16,4 @@ Links to Merit Badge Requirements
 # Discussion
 * [Safety](https://github.com/timothy-krock/STEM-Merit-Badge/wiki/Safety)
 * [Careers](https://github.com/timothy-krock/STEM-Merit-Badge/wiki/Careers)
+* [Programming](https://github.com/timothy-krock/STEM-Merit-Badge/wiki/Programming-Discussion)
