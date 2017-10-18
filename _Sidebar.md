@@ -1,4 +1,4 @@
-[Home](https://github.com/timothy-krock/STEM-Merit-Badge/wiki)
+# [Home](https://github.com/timothy-krock/STEM-Merit-Badge/wiki)
 
 Links to Merit Badge Requirements
 * [Robotics](https://www.meritbadge.org/wiki/index.php/Robotics)
